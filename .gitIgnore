@@ -1,0 +1,13 @@
+#Compilacion
+bin/
+obj/
+
+.vs/
+.vsCode/
+*.user
+
+*.log
+*.temporales
+
+.DS_Store
+Thumbs.db

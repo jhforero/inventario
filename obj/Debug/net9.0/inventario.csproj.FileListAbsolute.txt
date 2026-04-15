@@ -1,0 +1,14 @@
+C:\Users\jean.forero\Documents\InventarioPl\inventario\bin\Debug\net9.0\inventario.exe
+C:\Users\jean.forero\Documents\InventarioPl\inventario\bin\Debug\net9.0\inventario.deps.json
+C:\Users\jean.forero\Documents\InventarioPl\inventario\bin\Debug\net9.0\inventario.runtimeconfig.json
+C:\Users\jean.forero\Documents\InventarioPl\inventario\bin\Debug\net9.0\inventario.dll
+C:\Users\jean.forero\Documents\InventarioPl\inventario\bin\Debug\net9.0\inventario.pdb
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.AssemblyInfoInputs.cache
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.AssemblyInfo.cs
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.csproj.CoreCompileInputs.cache
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.dll
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\refint\inventario.dll
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.pdb
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\inventario.genruntimeconfig.cache
+C:\Users\jean.forero\Documents\InventarioPl\inventario\obj\Debug\net9.0\ref\inventario.dll
